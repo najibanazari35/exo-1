@@ -16,3 +16,9 @@ fermer.addEventListener("click",function(){
       fermer.classList.remove("actif");
     
 })
+
+
+
+
+
+
