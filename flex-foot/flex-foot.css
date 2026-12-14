@@ -1,0 +1,137 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    margin: auto;
+    height: 500px;
+}
+
+.contuner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 50%;
+    height: 200px;
+    background-color: rgb(7, 150, 7);
+
+}
+
+
+.border {
+    border: 1px solid rgb(243, 242, 239);
+}
+
+.width-gol {
+    width: 30%;
+}
+
+.contuner-101 {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    width: 13%;
+    height: 40%;
+}
+
+.contuner-202 {
+    display: flex;
+    align-items: center;
+    width: 25%;
+    height: 50%;
+}
+
+.contuner-202-deux {
+    justify-content: right;
+}
+
+.contuner-303 {
+    width: 30%;
+    height: 100%;
+
+}
+
+.contuner-404 {
+    width: 10%;
+
+    background-color: whitesmoke;
+}
+
+.height-15 {
+    height: 10%;
+}
+
+.border-rasius {
+    border-radius: 9999px 0 0 9999px;
+    border-right: none;
+
+
+}
+
+.contuner-404-deux {
+    justify-content: flex-start;
+
+}
+
+.border-rasius-deux {
+    border-radius: 0 9999px 9999px 0;
+
+    border-left: none;
+}
+
+.contuner-505 {
+    width: 50%;
+    height: 50%;
+}
+
+
+
+.ballon {
+    width: 20px;
+    height: 20px;
+    background-color: rgb(240, 229, 229);
+    border-radius: 50%;
+    position: absolute;
+    left: 40%;
+}
+
+button {
+    height: 50PX;
+    margin: 20px;
+}
+
+#bouton-gauche {
+    background-color: rgb(236, 45, 45);
+}
+
+#bouton-droite {
+    background-color: chartreuse;
+}
+
+.pos-centre {
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.pos-droite {
+    left: 95%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.pos-gauche {
+    left: 5%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.position-relative {
+    position: relative;
+    width: 630px;
+    display: flex;
+}

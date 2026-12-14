@@ -1,0 +1,82 @@
+* {
+  box-sizing: border-box; /* Empêche les bordures de décaler les tailles */
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* Chaque moitié du terrain */
+.contuner {
+  display: flex;
+  justify-content: space-between; /* Colle les éléments aux bords gauche et droit */
+  align-items: center; /* Centre les cages verticalement */
+  width: 350px;
+  height: 300px;
+  background-color: #078207;
+  border: 2px solid white;
+}
+
+/* Grande surface de réparation */
+.contuner-202 {
+  display: flex;
+  align-items: center;
+  width: 18%;
+  height: 55%;
+  border: 2px solid white;
+  border-left: none; /* Pas de double trait sur le bord extérieur */
+}
+
+.contuner-202-deux {
+  justify-content: flex-end;
+  border-left: 2px solid white;
+  border-right: none;
+}
+
+/* Petite surface (les 6 mètres) */
+.contuner-303 {
+  width: 45%;
+  height: 45%;
+  border: 2px solid white;
+  border-left: none;
+}
+
+.contuner-202-deux .contuner-303 {
+  border-left: 2px solid white;
+  border-right: none;
+}
+
+/* Conteneur du demi-cercle central */
+.contuner-101 {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  width: 15%;
+  height: 100%;
+  border: none; /* Enlève le cadre rectangle autour du rond */
+}
+
+.contuner-404-deux {
+  justify-content: flex-start;
+}
+
+/* Les deux demi-cercles au milieu */
+.contuner-404 {
+  width: 100%;
+  height: 35%;
+  border: 2px solid white;
+}
+
+.border-rasius {
+  border-radius: 9999px 0 0 9999px;
+  border-right: none;
+}
+
+.border-rasius-deux {
+  border-radius: 0 9999px 9999px 0;
+  border-left: none;
+}
