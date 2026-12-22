@@ -1,0 +1,67 @@
+body{
+    display: flex;
+    gap: 100px;
+}
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 50px);
+    grid-template-rows: 20px 100px;
+    gap: 4px;
+}
+
+.bloc-a {
+    grid-row: 1 / 3;
+}
+
+.container div {
+    background-color: purple;
+}
+.bloc-3{
+    grid-row:1/3;
+    grid-column-start:3 ;
+}
+
+
+.bloc-a1 {
+    grid-column: 1 / 4;
+}
+
+.bloc-b2 {
+    grid-column: 1 / 3;
+}
+
+.bloc-c3 {
+    grid-column: 3 / 4;
+}
+.bloc-f{
+    grid-column: 2 / 4;
+}
+.bloc-f-{
+    grid-column:  1/ 3;
+}
+.container2{
+     grid-template-rows: 50px 50px 50px;
+}
+.container-3{
+     display: grid;
+    grid-template-columns: repeat(3, 50px);
+    grid-template-rows: 20px 100px;
+    gap: 4px;
+}
+.container-3 div {
+    background-color: purple;
+}
+.bloc-a-1- {
+    grid-row: 1 / 3;
+}
+.bloc-b2- {
+    grid-row: 1 / 3;
+    grid-column: 2 / 4;
+}
+.bloc-a-3- {
+    grid-row: 1 / 3;
+    grid-column: 1 / 3;
+}
+.bloc-b4- {
+    grid-row: 1 / 3;
+}
