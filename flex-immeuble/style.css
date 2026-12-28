@@ -1,0 +1,29 @@
+body{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    background-color: rgb(7, 165, 73);
+}
+.contuner{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    width: 100px;
+    height: 50px;
+    padding: 5px;
+    background-color: rgb(99, 93, 93);
+    border: 1px solid white;
+}
+.item{
+    width: 30%;
+    height: 50%;
+    background-color: gold;
+}
+.item-2{
+     width: 30%;
+    height: 50%;
+    background-color: rgb(245, 244, 241);
+}

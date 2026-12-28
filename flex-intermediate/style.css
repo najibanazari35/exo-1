@@ -1,0 +1,63 @@
+.container{
+    width: 100%;
+    height: 100px;
+    
+}
+.un {
+background-color: rgb(40, 166, 40);
+}
+.deux{
+    display: flex;
+    background-color: chocolate;
+}
+.container-trois{
+    width: 100%;
+    height: 400px;
+    background-color: blue;
+}
+.item{
+      display: flex;
+    align-items: center;
+    justify-content: center;
+    color: azure;
+    width: 10%;
+    height: 80%;
+    background-color: rgb(75, 6, 132);
+}
+.gap{
+   
+    gap: 30PX;
+}
+.desplay{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.inner-container{
+    background-color: azure;
+    width: 30%;
+    height: 70%;
+}
+.item-3{
+  
+    width: 20%;
+    height: 20%;
+
+   background-color: rgb(75, 6, 132); 
+}
+.dsp{
+    display: flex;
+    gap: 10%;
+    justify-content: center;
+
+}
+@media (max-width: 994px) {
+  .dsp {
+    width: 60%;
+    gap: 5%;
+   
+  }
+   .item{
+        width: 40%;
+    }
+}

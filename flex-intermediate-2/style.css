@@ -1,0 +1,43 @@
+.contuner{
+    display: flex;
+    flex-direction: column;
+   
+    padding: 40px;
+    width: 100%;
+    height: 900px;
+    background-color: #008B8B;
+}
+.width{
+justify-content: space-around;
+   
+    width: 50%;
+    height: 20%;
+    background-color: rgb(255, 237, 132);
+}
+.contuner-B{
+     align-self: flex-end;
+}
+.contuner-C{
+    width: 100%;
+    height: 50% ;
+    background-color: #dda0dd;
+    margin-top: 40px;
+}
+.item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 15%;
+    height: 30%;
+    background-color:rgb(255, 194, 255);
+}
+.dsp{
+    display: flex;
+}
+.flex-end{
+    display: flex;
+    justify-content: end;
+}
+.item-bas {
+    align-self: flex-end;
+}

@@ -1,7 +1,9 @@
 body{
-    display: flex;
+    display: grid;
     gap: 100px;
+    grid-template-columns: repeat(6, 1fr);
 }
+
 .container {
     display: grid;
     grid-template-columns: repeat(3, 50px);
@@ -64,4 +66,235 @@ body{
 }
 .bloc-b4- {
     grid-row: 1 / 3;
+}
+.bloc-11{
+   grid-column: 1 / 4;
+}
+.cont{
+     grid-template-columns: repeat(4, 50px);
+}
+.bloc-336{
+    grid-column: 2 / 4;
+}
+.bloc-114{
+   grid-column: 1 / 5;
+}
+.bloc-f-1{
+     grid-column: 1 / 3;
+}
+.bloc-g-{
+     grid-column: 2 / 5;
+}
+.cont-4{
+    display: grid;
+    grid-template-columns: repeat(3, 50px);
+    grid-template-rows:  1fr ;
+    gap: 4px;
+}
+.cont-4 div {
+    background-color: purple;
+}
+.bloc-f-7{
+    grid-column: 1 / 2;
+}
+.container44{
+    grid-template-rows: 20px 100px 20px;
+}
+.bloc-g-7{
+    grid-column: 2/4;
+}
+.bloc-a1-89{
+    grid-column: 1/4;
+}
+.bloc-c3-89{
+    grid-column: 2/4;
+}
+.bloc-d3-89{
+      grid-column: 1/4;
+}
+.bloc-b2-891{
+      grid-column: 1/3;
+}
+.bloc-c3-891{
+      grid-column: 3/4;
+}
+.container-33{
+    grid-template-columns: repeat(1fr);
+    grid-template-rows: 1fr;
+}
+.container44a{
+    grid-template-rows: 1fr 1fr  1fr 1fr;
+}
+.bloc-1a{
+      grid-column: 1/4;
+}
+.bloc-2b{
+      grid-column: 1/2;
+}
+.bloc-3c{
+      grid-column: 2/3;
+}
+.bloc-8h{
+      grid-column: 1/4;
+}
+.container44a3{
+    grid-template-columns: repeat(1fr 1fr 1fr 1fr);
+     grid-template-rows: 1fr 90px 1fr;
+}
+.bloc-5eF{
+     grid-column: 4/5;
+}
+.bloc-1aF{
+    grid-column: 1/5;
+}
+.bloc-8hf{
+    grid-column: 1/5;
+}
+.container44a3f{
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: 90px 90px;
+}
+.bloc-1aF1{
+grid-column: 1 / 4;
+}
+.bloc-2b1F {
+    grid-column: 4 / 7;
+}
+
+.bloc-3cF5 {
+    grid-column: 1 / 3;
+}
+
+.bloc-4dF5 {
+    grid-column: 3 / 5;
+}
+
+.bloc-5eF5{
+    grid-column: 5 / 7;
+}
+.cont445{
+    grid-template-rows: 30px 90px 30px;
+}
+.bloc-12{
+    grid-column: 1 / 2;
+    grid-row: 1 / 4;
+
+}
+.bloc-13{
+    grid-column: 2/ 4;
+    
+}
+.bloc-14{
+    grid-column: 2 / 3;
+    
+}
+.bloc-15{
+    grid-column: 3 / 4;
+    
+}
+.bloc-16{
+    grid-column: 2 / 4;
+    
+}
+.bloc-12a{
+    grid-column: 1 / 3;
+    
+}
+.bloc-13a{
+    grid-column: 3 / 4;
+    grid-row: 1 / 4;
+    
+}
+.bloc-16a{
+    grid-column: 1 / 3;   
+}
+.cont44a3f{
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: 30px 90px 30px;
+}
+.bloc-12b{
+    grid-column: 1 / 7;   
+}
+.bloc-13b{
+    grid-column: 1 / 4;   
+}
+.bloc-14b{
+    grid-column: 4 / 7;   
+}
+.bloc-15b{
+    grid-column: 1 / 7;   
+}
+.cont44a3{
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+}
+.bloc-12c{
+    grid-column: 1 / 7;   
+}
+.bloc-13c{
+    grid-column: 1 / 4;   
+}
+.bloc-14c{
+    grid-column: 4 / 7;   
+}
+.bloc-15c{
+    grid-column: 1 / 7;   
+}
+.bloc-16c{
+    grid-column: 1 / 4;   
+}
+.bloc-17c{
+    grid-column: 4 / 7;   
+}
+.bloc-18c{
+    grid-column: 1 / 7;   
+}
+
+.co31{
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: 1fr 90px 1fr;
+}
+
+.bloc-12V{
+    grid-column: 1 / 6;   
+}
+.bloc-13V{
+    grid-column: 1 / 4;   
+}
+.bloc-14V{
+    grid-column: 4/ 5;   
+}
+.bloc-15V{
+    grid-column: 5 / 6;   
+}
+.bloc-16V{
+    grid-column: 1 / 6;   
+}
+.bloc-13Va4{
+    grid-column: 1 / 2;   
+}
+.bloc-14Va4{
+    grid-column: 2 / 3;   
+}
+.bloc-15va4{
+    grid-column: 3 / 6;     
+}
+.bloc-16V4{
+    grid-column: 1 / 6; 
+     
+}
+.bloc-15v123{
+    grid-column: 3 / 6; 
+     
+}
+.bloc-13V456{
+      grid-row: 1 / 4;    
+}
+.co3155{
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: 1fr 1fr 90px ;
+}
+.co3155{
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: 1fr 1fr 90px ;
 }
