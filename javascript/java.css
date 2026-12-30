@@ -28,6 +28,7 @@ button{
     font-weight: bold;
     font-size: 50px;
     color: aliceblue;
+    
 
    
 }
@@ -35,4 +36,7 @@ h1{
     margin-top: 10%;
     font-size: 50px;
    
+}
+.image{
+    display: none;
 }
